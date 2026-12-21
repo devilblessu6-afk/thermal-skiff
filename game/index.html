@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thermal Skiff — ride the rising air home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Thermal Skiff game canvas"></canvas>
+  <div id="bar">
+    <button id="btn-start" type="button">Launch</button>
+    <button id="btn-pause" type="button">Pause</button>
+    <button id="btn-sound" type="button">Sound on</button>
+    <span id="hint">Hold W / Space (or press the sky) to climb, S to dive,
+      A / D to brake and throttle, P pauses, M mutes.</span>
+  </div>
+  <p id="blurb">
+    You pilot a canvas-winged skiff with no engine worth the name.
+    Ride the pale columns of rising air, thread the brass hoops in
+    order, gather sun motes, and set her down on the striped strip
+    at the far end of three valleys — dawn coast, noon canyon and
+    the dusk highlands — before your hull or the daylight runs out.
+  </p>
+</main>
+<script src="src/levels.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

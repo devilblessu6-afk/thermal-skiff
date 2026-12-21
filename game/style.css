@@ -1,0 +1,57 @@
+/* Thermal Skiff page frame: a deep dusk backdrop so the canvas
+   sky reads as a lit window, controls in a single quiet row. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(1200px 700px at 50% 18%, #2b3a5e 0%, #141b30 62%, #0b0f1e 100%);
+  color: #f3e9d2;
+  font-family: Georgia, "Times New Roman", serif;
+  display: flex;
+  justify-content: center;
+  padding: 22px 14px 30px;
+}
+#stage { width: min(1280px, 100%); }
+#sky {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 2px solid rgba(243, 233, 210, 0.35);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(20, 27, 48, 0.6);
+  background: #87b5d9;
+  touch-action: none;
+  cursor: pointer;
+}
+#bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+#bar button {
+  font: inherit;
+  font-size: 16px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(243, 233, 210, 0.55);
+  background: linear-gradient(180deg, #f6c453, #e09a2b);
+  color: #33240a;
+  cursor: pointer;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.35);
+}
+#bar button:hover { filter: brightness(1.07); }
+#bar button:active { transform: translateY(2px); box-shadow: none; }
+#hint { font-size: 15px; font-style: italic; color: #cfd8ef; }
+#blurb {
+  margin: 12px 2px 0;
+  font-size: 17px;
+  line-height: 1.55;
+  color: #e8dfc8;
+  max-width: 92ch;
+}
+@media (max-width: 640px) {
+  #hint { font-size: 13px; }
+  #blurb { font-size: 15px; }
+}
